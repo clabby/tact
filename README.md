@@ -5,7 +5,11 @@
 [![Crates.io MSRV](https://img.shields.io/crates/msrv/tact?style=for-the-badge)](https://crates.io/crates/tact)
 [![Crates.io Version](https://img.shields.io/crates/v/tact?style=for-the-badge)](https://crates.io/crates/tact)
 
-Tact is a coding agent for your terminal, built on [Nanocodex](https://github.com/gakonst/nanocode).
+> [!IMPORTANT]
+>
+> Tact has been archived. At my workplace ([Commonware](https://commonware.xyz/)), we've moved onto a hosted variant of `tact` built on [Nanocode](https://github.com/nanocodexyz/nanocode) and Cloudflare. This repository is permissively licensed under Apache 2.0 - please feel free to fork and use it as you wish.
+
+Tact is a coding agent for your terminal, built on [Nanocode](https://github.com/nanocodexyz/nanocode).
 It runs OpenAI's GPT-6 models out of the box and can also drive Anthropic's Claude models. Alongside
 the terminal UI, every Tact process serves a web interface you can open from a browser or your phone,
 with a built-in code review panel. Agents can delegate work to subagents, keep a small long-term
